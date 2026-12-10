@@ -399,14 +399,43 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+.observing-photos,
+.poster-photo {
+  margin: 0.75em 0 1.25em;
+
+  img {
+    display: block;
+    margin-bottom: 0;
+  }
+
+  figcaption {
+    margin: 0;
+  }
+}
+
 .observing-photos {
   display: grid;
   grid-template-columns: minmax(0, 0.454fr) minmax(0, 0.750fr);
   gap: 0.5em;
-  max-width: 34rem;
+  max-width: 210px;
 
-  img { margin-bottom: 0; }
-  figcaption { grid-column: 1 / -1; }
+  @include breakpoint($medium) {
+    max-width: 246px;
+  }
+
+  figcaption {
+    grid-column: 1 / -1;
+  }
 }
 
-.poster-photo { max-width: 21rem; }
+.poster-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 114px) minmax(0, 245px);
+  gap: 0.75em;
+  align-items: center;
+
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(0, 144px) minmax(0, 245px);
+  }
+}
