@@ -14,4 +14,4 @@ JinWu is a Python toolkit for light-curve and spectral analysis of high-energy t
 
 A Python client for submitting and managing Einstein Probe WXT and FXT data-processing jobs over SSH.
 
-[Source code](https://github.com/xinxiangsun/eptools)
+[Source code](https://github.com/xinxiangsun/eptools) · [Documentation (中文)](https://eptatools.readthedocs.io/zh-cn/latest/)
