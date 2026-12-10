@@ -7,12 +7,14 @@
 <div itemscope itemtype="http://schema.org/Person">
 
   {% if author.avatar %}
+    {% assign avatar_url = author.avatar %}
+    {% unless author.avatar contains "://" %}
+      {% assign avatar_url = author.avatar | prepend: "/images/" | prepend: base_path %}
+    {% endunless %}
     <div class="author__avatar">
-      {% if author.avatar contains "://" %}
-        <img src="{{ author.avatar }}" alt="{{ author.name }}">
-      {% else %}
-        <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
-      {% endif %}
+      <a href="{{ avatar_url }}" aria-label="View full-size photo of {{ author.name | escape }}">
+        <img src="{{ avatar_url }}" alt="{{ author.name | escape }}">
+      </a>
     </div>
   {% endif %}
 
