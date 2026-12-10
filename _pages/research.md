@@ -12,6 +12,11 @@ I use observations from the Wide-field X-ray Telescope (WXT) and the Follow-up X
 
 I compare X-ray absorption with neutral hydrogen column densities inferred from optical spectra of distant transients. I am interested in what the two measurements can tell us about the gas along the line of sight, including the effects of metallicity and ionization.
 
+<figure class="poster-photo">
+  <a href="{{ '/images/ep-workshop-poster.webp' | relative_url }}"><img src="{{ '/images/ep-workshop-poster.webp' | relative_url }}" width="1152" height="2048" loading="lazy" alt="Xinxiang presenting a poster at the 2026 Einstein Probe Science Workshop."></a>
+  <figcaption>Presenting my poster on a high-redshift fast X-ray transient at the Einstein Probe Science Workshop in Hangzhou, November 2026.</figcaption>
+</figure>
+
 ## Prompt and afterglow emission
 
 I model prompt spectra and broadband afterglows of gamma-ray bursts and related transients. I am particularly interested in what joint X-ray and gamma-ray measurements, including upper limits, can tell us about bursts that are bright in soft X-rays.
