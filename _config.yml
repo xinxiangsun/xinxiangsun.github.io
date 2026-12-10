@@ -83,7 +83,7 @@ analytics:
 # Site Author
 author:
   name             : *name
-  avatar           :
+  avatar           : "xinxiang-sun.jpg"
   bio              : "Astrophysics PhD student at NAOC, Chinese Academy of Sciences"
   location         : "Beijing, China"
   employer         :
