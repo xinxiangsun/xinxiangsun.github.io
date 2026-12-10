@@ -1,7 +1,7 @@
 ---
 title: "Research"
 permalink: /research/
-excerpt: "Einstein Probe fast X-ray transients, high-redshift absorption, and gamma-ray burst modeling."
+excerpt: "Fast X-ray transients, gamma-ray bursts, high-redshift absorption, and gravitational-wave counterparts."
 ---
 
 ## Fast X-ray transients with Einstein Probe
@@ -15,3 +15,7 @@ I compare X-ray absorption with neutral hydrogen column densities inferred from 
 ## Prompt and afterglow emission
 
 I model prompt spectra and broadband afterglows of gamma-ray bursts and related transients. I am particularly interested in what joint X-ray and gamma-ray measurements, including upper limits, can tell us about bursts that are bright in soft X-rays.
+
+## Gravitational-wave counterparts
+
+I am interested in what electromagnetic observations of binary neutron star mergers can tell us about the fate of their remnants and how those observations can constrain the maximum neutron star mass.
